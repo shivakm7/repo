@@ -1,0 +1,7 @@
+groups:
+  - name: servers
+    rules:
+      - alert: HighCpuAnomalies
+        expr: increase(server_anomalies_total[5m]) > 5
+        labels:
+          severity: warning
